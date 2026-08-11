@@ -9,13 +9,9 @@ using namespace chrono;
 int main()
 {
     auto start = high_resolution_clock::now();
-	for (int i = 0; i < 5;i++)
-	{
-		cout << "Hello World!\n";
-	}
 	for (int i = 0; i < 1000000; i++)
 	{
-		cout << "";
+		cout << "Hello World!\n";
 	}
 	auto end = high_resolution_clock::now();
 	auto duration = duration_cast<microseconds>(end - start);
